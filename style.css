@@ -1,0 +1,182 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #1e3a8a;
+  font-family: Arial, sans-serif;
+}
+
+.page {
+  width: 1200px;
+  margin: 40px auto;
+  background: white;
+  display: grid;
+  grid-template-columns: 320px 1fr;
+}
+
+/* LEFT */
+.left {
+  border-right: 2px solid #000;
+  padding: 40px 30px;
+}
+
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.profile img {
+  width: 90px;
+  border-radius: 50%;
+}
+
+.profile-text h1 {
+  margin: 0;
+  font-size: 26px;
+}
+
+.profile-text h1 span {
+  font-weight: 300;
+}
+
+.profile-text h2 {
+  margin-top: 5px;
+  font-size: 14px;
+}
+
+.left h3 {
+  margin-top: 40px;
+  font-size: 14px;
+  letter-spacing: 1px;
+}
+
+.left p {
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.contact-item img {
+  width: 40px;
+  height: 40px;
+}
+
+/* RIGHT */
+.right {
+  padding: 40px;
+}
+
+.top-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 40px;
+}
+
+.right h3 {
+  font-size: 16px;
+  border-bottom: 2px solid #000;
+  padding-bottom: 8px;
+}
+
+.right h4 {
+  margin-top: 20px;
+  margin-bottom: 5px;
+}
+
+.right em {
+  font-size: 12px;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.right ul {
+  font-size: 13px;
+  padding-left: 18px;
+}
+
+.cert {
+  margin: 40px 0;
+  font-size: 14px;
+}
+
+.bottom-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 40px;
+  border-top: 2px solid #000;
+  padding-top: 30px;
+}
+
+/* PROGRAMS */
+.icons {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 30px;
+}
+
+.program {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.circle {
+  width: 48px;
+  height: 48px;
+  border: 2px solid #000;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+}
+
+.level {
+  display: flex;
+  gap: 5px;
+}
+
+.dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  border: 1px solid #000;
+}
+
+.dot.filled {
+  background: #000;
+}
+
+/* INTERESTS */
+.interests {
+  margin-top: 40px;
+  border-top: 2px solid #000;
+  padding-top: 20px;
+}
+
+.interest-list {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+.interest {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: 12px;
+}
+
+.interest img {
+  width: 60px;
+  margin-bottom: 6px;
+}
